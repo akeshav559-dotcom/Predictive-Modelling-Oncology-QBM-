@@ -1,0 +1,11 @@
+Flask
+numpy
+pandas
+scikit-learn
+tensorflow
+pennylane
+qiskit
+pennylane-qiskit
+matplotlib
+seaborn
+reportlab
